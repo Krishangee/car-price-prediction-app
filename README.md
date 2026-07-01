@@ -2,6 +2,8 @@
 
 An end-to-end machine learning web application that predicts the resale price of a car based on its specifications and history. The system trains a Random Forest Regressor on the CarDekho vehicle dataset and serves real-time predictions through a Flask web app.
 
+🔗 **Live Demo:** [car-price-prediction-app.onrender.com](https://car-price-prediction-app.onrender.com)
+
 ---
 
 ## 👤 Developer
