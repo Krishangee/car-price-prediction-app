@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.env
+venv/
+env/
+
+# Dataset (downloaded via train.py, not tracked in repo)
+vehicle-dataset-from-cardekho/
+
+# OS files
+.DS_Store
